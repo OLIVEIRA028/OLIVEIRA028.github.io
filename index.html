@@ -3,6 +3,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>João Paulo De Oliveira (Oliveira) — Software &amp; Cloud Architect</title>
   <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <meta name="description" content="João Paulo De Oliveira (Oliveira) — Full-Stack Developer, Software Architect, Cloud Architect, and Founder of Olivex." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://oliveira028.github.io/" />
+  <meta property="og:title" content="João Paulo De Oliveira (Oliveira) — Software &amp; Cloud Architect" />
+  <meta property="og:description" content="Full-Stack Developer, Software &amp; Cloud Architect, and Founder of Olivex. Modular ERPs, INPI-registered HealthTech (BR512026009687-1), RPA &amp; Cloud Infrastructure." />
+  <meta property="og:image" content="https://oliveira028.github.io/assets/oliveira.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -147,6 +154,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <a href="https://lattes.cnpq.br/7461215439014351" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-surface-container border border-outline text-ice-blue font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-secondary hover:text-on-surface">
                   <span class="material-symbols-outlined text-body-md text-muted-accent" aria-hidden="true">school</span>
                   <span data-design-text-token="label-md">Lattes</span>
+                </a>
+                <a href="assets/Joao_Paulo_Oliveira_CV_2026.pdf" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-surface-container border border-outline text-ice-blue font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-secondary hover:text-on-surface">
+                  <span class="material-symbols-outlined text-body-md text-muted-accent" aria-hidden="true">download</span>
+                  <span data-i18n="hero.ctaCv" data-design-text-token="label-md">CV (PDF)</span>
                 </a>
                 <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-surface-container border border-outline text-ice-blue font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-secondary hover:text-on-surface">
                   <span data-i18n="hero.ctaContact" data-design-text-token="label-md">Contact</span>
@@ -334,10 +345,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span id="sfi-browser-url" class="font-mono text-mono-xs text-muted-accent">
                   sfi.olivex.net.br/dashboard
                 </span>
-                <span class="font-mono text-mono-xs text-ice-blue">SFI v4.2</span>
+                <span class="font-mono text-mono-xs text-ice-blue">SFI v4.2 &bull; Click to zoom</span>
               </div>
 
-              <div role="tabpanel" id="panel-dashboard" aria-labelledby="tab-dashboard" tabindex="0" class="sfi-panel overflow-hidden">
+              <div role="tabpanel" id="panel-dashboard" aria-labelledby="tab-dashboard" tabindex="0" class="sfi-panel overflow-hidden cursor-zoom-in">
                 <img src="assets/sfi/DashboardSFI.png" alt="Fisiocentro SFI Dashboard module" class="w-full object-contain bg-[#070b16]" style="max-height: 400px;">
               </div>
               <div role="tabpanel" id="panel-patient" aria-labelledby="tab-patient" tabindex="0" class="sfi-panel hidden overflow-hidden">
@@ -614,6 +625,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           'hero.kicker': 'Full-Stack Developer • Software Architect • Cloud Architect',
           'hero.bio': 'Founder of Olivex and Computer Science undergraduate (UDF). I design and ship production software end-to-end — modular ERPs in Java/Spring & React/TypeScript, INPI-registered HealthTech platforms (BR512026009687-1), Python RPA pipelines, native macOS/iOS tooling, and Linux cloud infrastructure.',
           'hero.ctaPrimary': 'View Systems',
+          'hero.ctaCv': 'CV (PDF)',
           'hero.ctaContact': 'Contact',
           'systems.heading': 'Systems Built & Architecture',
           'systems.sub': 'Production Deployments • Brasília, DF',
@@ -653,6 +665,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           'hero.kicker': 'Desenvolvedor Full-Stack • Arquiteto de Software • Arquiteto Cloud',
           'hero.bio': 'Fundador da Olivex e graduando em Ciência da Computação (UDF). Projeto e entrego software em produção de ponta a ponta — ERPs modulares em Java/Spring & React/TypeScript, plataformas HealthTech registradas no INPI (BR512026009687-1), pipelines RPA em Python, apps nativos macOS/iOS e infraestrutura Linux em nuvem.',
           'hero.ctaPrimary': 'Ver Sistemas',
+          'hero.ctaCv': 'Currículo (PDF)',
           'hero.ctaContact': 'Contato',
           'systems.heading': 'Sistemas & Arquitetura',
           'systems.sub': 'Implantações em Produção • Brasília, DF',
@@ -753,6 +766,28 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         });
 
         captionEl.textContent = sfiModules[currentTab][currentLang];
+      });
+
+      // Lightbox zoom for SFI screenshots
+      const lightbox = document.createElement('div');
+      lightbox.id = 'sfi-lightbox';
+      lightbox.className = 'fixed inset-0 z-50 hidden bg-black/85 flex items-center justify-center p-4 cursor-zoom-out';
+      lightbox.innerHTML = '<img id="sfi-lightbox-img" src="" alt="SFI Preview" class="max-w-full max-h-[90vh] rounded-md border border-outline shadow-2xl" />';
+      document.body.appendChild(lightbox);
+      const lbImg = document.getElementById('sfi-lightbox-img');
+
+      document.querySelectorAll('.sfi-panel img').forEach((img) => {
+        img.parentElement.classList.add('cursor-zoom-in');
+        img.addEventListener('click', () => {
+          lbImg.src = img.src;
+          lbImg.alt = img.alt;
+          lightbox.classList.remove('hidden');
+        });
+      });
+
+      lightbox.addEventListener('click', () => lightbox.classList.add('hidden'));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') lightbox.classList.add('hidden');
       });
     })();
   </script>
