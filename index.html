@@ -1,239 +1,646 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>João Paulo De Oliveira (Oliveira) — Software &amp; Cloud Architect</title>
   <link rel="icon" type="image/png" href="assets/favicon.png" />
-  <meta name="description" content="João Paulo De Oliveira (Oliveira) — Full-Stack Developer, Software Architect, Cloud Architect, and Founder of Olivex." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#4169E1',
+        'on-primary': '#FFFFFF',
+        'secondary': '#718FE9',
+        'on-secondary': '#080D1A',
+        'surface': '#080D1A',
+        'on-surface': '#FFFFFF',
+        'surface-container': '#0D1426',
+        'on-surface-container': '#D0DAF8',
+        'surface-container-high': '#161B29',
+        'on-surface-container-high': '#FFFFFF',
+        'muted-accent': '#A0B4F0',
+        'ice-blue': '#D0DAF8',
+        'outline': '#2B3554',
+        'outline-variant': '#1B243E',
+        'white-badge': '#FFFFFF',
+        'on-white-badge': '#080D1A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-y': '64px',
+        'section-y-mobile': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.025em', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.02em', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.015em', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '500' }],
+        'mono-xs': ['12px', { lineHeight: '16px', letterSpacing: '0.02em', fontWeight: '500' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'tab-switch': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'tab-switch': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'tab-switch': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
 </head>
-<body>
-  <header class="navbar">
-    <div class="container nav-inner">
-      <a href="#top" class="brand">
-        <span class="brand-dot"></span>
-        <span>Oliveira</span>
-      </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#projects" data-i18n="nav.projects">Systems</a>
-        <a href="#olivex" data-i18n="nav.olivex">Olivex &amp; SFI</a>
-        <a href="#stack" data-i18n="nav.stack">Stack</a>
-        <a href="#contact" data-i18n="nav.contact">Contact</a>
-      </nav>
-      <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language">PT-BR</button>
-    </div>
-  </header>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
-  <main id="top">
-    <section class="hero">
-      <div class="container hero-profile">
-        <div class="hero-avatar-wrap">
-          <img src="assets/oliveira.jpg" alt="João Paulo De Oliveira (Oliveira)" class="hero-avatar" />
-        </div>
-        <div class="hero-copy">
-          <p class="hero-kicker" data-i18n="hero.kicker">Full-Stack Developer &bull; Software Architect &bull; Cloud Architect</p>
-          <h1>João Paulo De Oliveira <span class="accent">(Oliveira)</span></h1>
-          <p class="hero-summary" data-i18n="hero.summary">
-            Founder of <strong>Olivex</strong> and Computer Science undergraduate (UDF). I design and ship production
-            software end-to-end — modular ERPs in Java/Spring &amp; React/TypeScript, INPI-registered HealthTech
-            platforms (<code>BR512026009687-1</code>), Python RPA pipelines, native macOS/iOS tooling, and Linux cloud infrastructure.
-          </p>
-          <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaShowcase">View Systems</a>
-            <a href="https://github.com/OLIVEIRA028" target="_blank" rel="noreferrer" class="btn btn-secondary">GitHub</a>
-            <a href="https://www.linkedin.com/in/oliveira028/" target="_blank" rel="noreferrer" class="btn btn-secondary">LinkedIn</a>
-            <a href="#contact" class="btn btn-secondary" data-i18n="nav.contact">Contact</a>
+    <!-- HEADER / NAVBAR -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-6xl mx-auto px-8 h-16 flex items-center justify-between gap-6">
+        <a href="#top" class="inline-flex items-center gap-2.5 text-on-surface hover:text-secondary transition-colors duration-state-change ease-state-change">
+          <span class="w-2 h-2 rounded-full bg-primary shrink-0" aria-hidden="true"></span>
+          <span data-design-text-token="title-md" class="font-title text-title-md tracking-tight">Oliveira</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="#systems" data-i18n="nav.systems" class="font-label text-label-md text-ice-blue hover:text-on-surface transition-colors duration-state-change ease-state-change">Systems</a>
+          <a href="#olivex" data-i18n="nav.olivex" class="font-label text-label-md text-ice-blue hover:text-on-surface transition-colors duration-state-change ease-state-change">Olivex &amp; SFI</a>
+          <a href="#stack" data-i18n="nav.stack" class="font-label text-label-md text-ice-blue hover:text-on-surface transition-colors duration-state-change ease-state-change">Stack</a>
+          <a href="#contact" data-i18n="nav.contact" class="font-label text-label-md text-ice-blue hover:text-on-surface transition-colors duration-state-change ease-state-change">Contact</a>
+        </nav>
+
+        <button id="lang-toggle" type="button" aria-label="Toggle language between English and Brazilian Portuguese" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-surface-container border border-outline font-mono text-mono-xs text-muted-accent hover:border-secondary hover:text-on-surface transition-colors duration-state-change ease-state-change">
+          <span id="lang-en" class="text-on-surface font-semibold">EN</span>
+          <span class="text-muted-accent">/</span>
+          <span id="lang-pt">PT-BR</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- SECTION 1 — HERO (RESUME-STYLE COMPACT HEADER) -->
+      <section class="bg-surface py-16">
+        <div class="max-w-6xl mx-auto px-8">
+          <div class="flex flex-col sm:flex-row items-start gap-6 sm:gap-8">
+            <img src="assets/oliveira.jpg" alt="João Paulo De Oliveira portrait" class="w-32 h-32 rounded-full object-cover border-2 border-secondary shrink-0">
+            <div class="flex flex-col gap-4 max-w-3xl">
+              <p data-i18n="hero.kicker" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-muted-accent">
+                Full-Stack Developer • Software Architect • Cloud Architect
+              </p>
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface text-balance">
+                João Paulo De Oliveira <span class="text-secondary">(Oliveira)</span>
+              </h1>
+              <p data-i18n="hero.bio" data-design-text-token="body-lg" class="font-body text-body-lg text-ice-blue text-pretty">
+                Founder of Olivex and Computer Science undergraduate (UDF). I design and ship production software end-to-end — modular ERPs in Java/Spring &amp; React/TypeScript, INPI-registered HealthTech platforms (BR512026009687-1), Python RPA pipelines, native macOS/iOS tooling, and Linux cloud infrastructure.
+              </p>
+              <div class="flex flex-wrap items-center gap-3 pt-2">
+                <!-- COMPONENT: button-primary -->
+                <a href="#systems" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-primary text-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-secondary hover:text-on-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary">
+                  <span data-i18n="hero.ctaPrimary" data-design-text-token="label-md">View Systems</span>
+                </a>
+                <!-- COMPONENT: button-secondary -->
+                <a href="https://github.com/OLIVEIRA028" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-surface-container border border-outline text-ice-blue font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-secondary hover:text-on-surface">
+                  <span data-design-text-token="label-md">GitHub</span>
+                </a>
+                <a href="https://www.linkedin.com/in/oliveira028/" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-surface-container border border-outline text-ice-blue font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-secondary hover:text-on-surface">
+                  <span data-design-text-token="label-md">LinkedIn</span>
+                </a>
+                <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-surface-container border border-outline text-ice-blue font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-secondary hover:text-on-surface">
+                  <span data-i18n="hero.ctaContact" data-design-text-token="label-md">Contact</span>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="projects" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <h2 data-i18n="projects.title">Systems Built &amp; Architecture</h2>
-          <p data-i18n="projects.subtitle">Production platforms and open-source repositories.</p>
-        </div>
-
-        <div class="case-list">
-          <article class="case-row">
-            <div class="case-meta">
-              <span class="case-label" data-i18n="projects.matsuLabel">Retail &amp; Distribution ERP</span>
-              <h3>Matsuflora ERP &amp; POS</h3>
-              <div class="case-tags">
-                <span>Java 21</span><span>Spring Boot 3.3</span><span>Spring Cloud</span>
-                <span>React 19</span><span>TypeScript</span><span>Keycloak</span>
-                <span>Electron</span><span>Docker</span>
-              </div>
-            </div>
-            <div class="case-body">
-              <p data-i18n="projects.matsuDesc">
-                Containerized modular monolith ERP separating Catalog, Receiving, Sales, Finance, and a Shared Kernel.
-                Includes SEFAZ NF-e XML De-Para import, Veiling integration, Keycloak SSO, real-time WebSocket/STOMP
-                updates, and an Electron desktop POS communicating via serial port and native C/C++ FFI DLLs for TEF/Pinpad (Cielo Conecta).
-              </p>
-            </div>
-          </article>
-
-          <article class="case-row">
-            <div class="case-meta">
-              <span class="case-label" data-i18n="projects.fisioLabel">HealthTech &bull; INPI BR512026009687-1</span>
-              <h3>Fisiocentro SFI &amp; RPA Suite</h3>
-              <div class="case-tags">
-                <span>React Native</span><span>Expo</span><span>Python</span>
-                <span>FastAPI</span><span>Playwright</span><span>BouncyCastle</span>
-                <span>AWS S3</span><span>PostgreSQL</span>
-              </div>
-            </div>
-            <div class="case-body">
-              <p data-i18n="projects.fisioDesc">
-                Clinical and hospital operations system with full auditability and rollback, TISS/ANS medical billing XML
-                generation, digital signatures (BouncyCastle), and selective PDF compression. Complemented by Python RPA
-                bots integrated with SoulMV and insurance portals (GEAP/TopSaúde, WebPlan Assefaz).
-              </p>
-            </div>
-          </article>
-
-          <article class="case-row">
-            <div class="case-meta">
-              <span class="case-label" data-i18n="projects.olivexLabel">Internal Engineering Suite</span>
-              <h3>Olivex Desk &amp; Mobile</h3>
-              <div class="case-tags">
-                <span>Swift</span><span>SwiftUI</span><span>AppKit</span>
-                <span>UIKit</span><span>SSH Telemetry</span><span>NGINX</span>
-                <span>CrowdSec</span>
-              </div>
-            </div>
-            <div class="case-body">
-              <p data-i18n="projects.olivexDesc">
-                Native macOS and iOS platform for business management, contracts, IMAP sync, and SLA Service Desk with
-                automatic incident telemetry (HTTP errors, console logs, screenshots). Features direct SSH-tunneled
-                observability monitoring PostgreSQL sessions, AWS S3, CrowdSec IPS, and NGINX error logs in real time.
-              </p>
-            </div>
-          </article>
-
-          <article class="case-row">
-            <div class="case-meta">
-              <span class="case-label" data-i18n="projects.ossLabel">Open Source</span>
-              <h3>Digital Library Search &amp; Data Structures</h3>
-              <div class="case-tags">
-                <span>Python</span><span>Quick Sort</span><span>Linear Search</span><span>Data Structures</span>
-              </div>
-            </div>
-            <div class="case-body">
-              <p data-i18n="projects.ossDesc">
-                Modular Python search engine for academic repositories and practical implementations of linked lists,
-                stacks, queues, and memory allocation.
-              </p>
-              <div class="case-links">
-                <a href="https://github.com/OLIVEIRA028/Sistema-de-Busca-para-Bibliotecas-Digitais" target="_blank" rel="noreferrer">Sistema-de-Busca-para-Bibliotecas-Digitais &rarr;</a>
-                <a href="https://github.com/OLIVEIRA028/EstruturasDeDados" target="_blank" rel="noreferrer">EstruturasDeDados &rarr;</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="olivex" class="section">
-      <div class="container">
-        <div class="olivex-header">
-          <div class="olivex-brand-box">
-            <img src="assets/olivex-logo.svg" alt="Olivex" class="olivex-logo" />
+      <!-- SECTION 2 — SYSTEMS BUILT & ARCHITECTURE -->
+      <section id="systems" class="bg-surface-container border-t border-outline-variant py-16">
+        <div class="max-w-6xl mx-auto px-8">
+          <div class="flex items-center justify-between border-b border-outline pb-4 mb-2">
+            <h2 data-i18n="systems.heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
+              Systems Built &amp; Architecture
+            </h2>
+            <span data-i18n="systems.sub" data-design-text-token="mono-xs" class="font-mono text-mono-xs text-muted-accent">
+              Production Deployments • Brasília, DF
+            </span>
           </div>
-          <div class="olivex-intro">
-            <h2 data-i18n="olivex.title">Olivex &amp; SFI Platform</h2>
-            <p data-i18n="olivex.desc">
-              I founded <strong>Olivex</strong> to build mission-critical software for healthcare, clinics, and commercial
-              operations. Below are real screens from <strong>SFI (Sistema Fisiocentro de Informação)</strong> —
-              registered at INPI (<code>BR512026009687-1</code>) and running in production for clinical and hospital management.
+
+          <!-- Row 1: Matsuflora ERP & POS -->
+          <article class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 py-8 border-b border-outline-variant items-start">
+            <div class="md:col-span-5 flex flex-col gap-3">
+              <span data-i18n="sys1.cat" data-design-text-token="mono-xs" class="font-mono text-mono-xs text-muted-accent">
+                Retail &amp; Distribution ERP
+              </span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                Matsuflora ERP &amp; POS
+              </h3>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">Java 21</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">Spring Boot 3.3</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">Spring Cloud</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">React 19</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">TypeScript</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">Keycloak SSO</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">Electron FFI</span>
+              </div>
+            </div>
+            <div class="col-span-7">
+              <p data-i18n="sys1.desc" data-design-text-token="body-md" class="font-body text-body-md text-ice-blue text-pretty">
+                Modular monolith ERP (Java 21, Spring Boot 3.3, Spring Cloud, React 19, TypeScript, Keycloak SSO, Docker Compose) separating Catalog, Receiving, Sales, Finance, and Shared Kernel, with SEFAZ NF-e XML De-Para import, Veiling integration, WebSocket/STOMP real-time updates, and Electron desktop POS with serial + native C/C++ FFI DLL integration for TEF/Pinpad (Cielo Conecta).
+              </p>
+            </div>
+          </article>
+
+          <!-- Row 2: Fisiocentro SFI & RPA Suite -->
+          <article class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 py-8 border-b border-outline-variant items-start">
+            <div class="md:col-span-5 flex flex-col gap-3">
+              <span data-i18n="sys2.cat" data-design-text-token="mono-xs" class="font-mono text-mono-xs text-muted-accent">
+                HealthTech • INPI BR512026009687-1
+              </span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                Fisiocentro SFI &amp; RPA Suite
+              </h3>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">React Native / Expo</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">TISS/ANS XML</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">BouncyCastle</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">AWS S3</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">FastAPI</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">Playwright</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">pdfplumber</span>
+              </div>
+            </div>
+            <div class="col-span-7">
+              <p data-i18n="sys2.desc" data-design-text-token="body-md" class="font-body text-body-md text-ice-blue text-pretty">
+                Clinical/hospital platform (Web &amp; React Native/Expo), full auditability and rollback, TISS/ANS medical billing XML, BouncyCastle digital signatures, AWS S3/WebDAV, plus Python RPA bots (FastAPI, Playwright, Selenium, pdfplumber) integrated with SoulMV and GEAP/TopSaúde/WebPlan Assefaz.
+              </p>
+            </div>
+          </article>
+
+          <!-- Row 3: Olivex Desk & Mobile -->
+          <article class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 py-8 border-b border-outline-variant items-start">
+            <div class="md:col-span-5 flex flex-col gap-3">
+              <span data-i18n="sys3.cat" data-design-text-token="mono-xs" class="font-mono text-mono-xs text-muted-accent">
+                Internal Engineering Suite
+              </span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                Olivex Desk &amp; Mobile
+              </h3>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">Swift</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">SwiftUI</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">AppKit / UIKit</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">SSH Tunnel</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">PostgreSQL</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">CrowdSec IPS</span>
+              </div>
+            </div>
+            <div class="col-span-7">
+              <p data-i18n="sys3.desc" data-design-text-token="body-md" class="font-body text-body-md text-ice-blue text-pretty">
+                Native macOS &amp; iOS platform (Swift, SwiftUI, AppKit, UIKit) for contracts, billing, IMAP sync, SLA Service Desk with incident telemetry, and direct SSH-tunneled observability monitoring PostgreSQL sessions, AWS S3, CrowdSec IPS, and NGINX logs.
+              </p>
+            </div>
+          </article>
+
+          <!-- Row 4: Digital Library Search & Data Structures -->
+          <article class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 py-8 items-start">
+            <div class="md:col-span-5 flex flex-col gap-3">
+              <span data-i18n="sys4.cat" data-design-text-token="mono-xs" class="font-mono text-mono-xs text-muted-accent">
+                Open Source
+              </span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                Digital Library Search &amp; Data Structures
+              </h3>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">Python</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">Quick Sort</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">Linear Search</span>
+                <span class="px-2 py-0.5 rounded-sm bg-surface-container-high border border-outline font-mono text-mono-xs text-ice-blue">Data Structures</span>
+              </div>
+            </div>
+            <div class="md:col-span-7 flex flex-col gap-3">
+              <p data-i18n="sys4.desc" data-design-text-token="body-md" class="font-body text-body-md text-ice-blue text-pretty">
+                Python modular search engine (Quick Sort, Linear Search) and data structures implementations built for algorithmic clarity and predictable runtime behavior.
+              </p>
+              <div>
+                <a href="https://github.com/OLIVEIRA028" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-mono text-mono-xs text-secondary hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                  <span>github.com/OLIVEIRA028</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 3 — OLIVEX & INTERACTIVE SFI SHOWCASE -->
+      <section id="olivex" class="bg-surface border-t border-outline-variant py-16">
+        <div class="max-w-6xl mx-auto px-8">
+
+          <!-- Header row: Olivex white badge left + description right -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-center pb-10 border-b border-outline-variant">
+            <div class="md:col-span-4 flex items-center">
+              <div class="bg-white-badge rounded-md p-3.5 inline-flex items-center justify-center border border-outline">
+                <img src="assets/olivex-logo.svg" alt="Olivex logo" class="h-14 w-auto object-contain">
+              </div>
+            </div>
+            <div class="md:col-span-8 flex flex-col gap-2">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-muted-accent">
+                Olivex • INPI BR512026009687-1
+              </span>
+              <h2 data-i18n="olivex.heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
+                Olivex &amp; Fisiocentro SFI Platform
+              </h2>
+              <p data-i18n="olivex.desc" data-design-text-token="body-md" class="font-body text-body-md text-ice-blue text-pretty">
+                Olivex is my software engineering studio focused on mission-critical enterprise and healthcare systems. SFI (INPI BR512026009687-1) is our flagship clinical management platform powering reception, electronic medical records, TISS/ANS billing, and real-time operational panels.
+              </p>
+            </div>
+          </div>
+
+          <!-- Interactive Tabbed Product Viewer (compact max-width 760px, max-height 440px) -->
+          <div class="pt-10 mx-auto" style="max-width: 760px;" data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+            <div role="tablist" aria-label="SFI Modules" class="flex flex-wrap items-center gap-2 mb-4">
+              <button role="tab" id="tab-dashboard" aria-selected="true" aria-controls="panel-dashboard" tabindex="0" data-sfi-tab="dashboard" class="sfi-tab px-3 py-1.5 rounded bg-primary text-on-primary font-mono text-mono-xs transition-colors duration-tab-switch ease-tab-switch">
+                <span data-i18n="tab.dashboard" data-design-text-token="mono-xs">Dashboard</span>
+              </button>
+              <button role="tab" id="tab-patient" aria-selected="false" aria-controls="panel-patient" tabindex="-1" data-sfi-tab="patient" class="sfi-tab px-3 py-1.5 rounded bg-surface-container border border-outline text-ice-blue font-mono text-mono-xs transition-colors duration-tab-switch ease-tab-switch hover:border-secondary hover:text-on-surface">
+                <span data-i18n="tab.patient" data-design-text-token="mono-xs">Patient Care</span>
+              </button>
+              <button role="tab" id="tab-records" aria-selected="false" aria-controls="panel-records" tabindex="-1" data-sfi-tab="records" class="sfi-tab px-3 py-1.5 rounded bg-surface-container border border-outline text-ice-blue font-mono text-mono-xs transition-colors duration-tab-switch ease-tab-switch hover:border-secondary hover:text-on-surface">
+                <span data-i18n="tab.records" data-design-text-token="mono-xs">Medical Records</span>
+              </button>
+              <button role="tab" id="tab-panel" aria-selected="false" aria-controls="panel-panel" tabindex="-1" data-sfi-tab="panel" class="sfi-tab px-3 py-1.5 rounded bg-surface-container border border-outline text-ice-blue font-mono text-mono-xs transition-colors duration-tab-switch ease-tab-switch hover:border-secondary hover:text-on-surface">
+                <span data-i18n="tab.panel" data-design-text-token="mono-xs">Clinical Panel</span>
+              </button>
+              <button role="tab" id="tab-schedule" aria-selected="false" aria-controls="panel-schedule" tabindex="-1" data-sfi-tab="schedule" class="sfi-tab px-3 py-1.5 rounded bg-surface-container border border-outline text-ice-blue font-mono text-mono-xs transition-colors duration-tab-switch ease-tab-switch hover:border-secondary hover:text-on-surface">
+                <span data-i18n="tab.schedule" data-design-text-token="mono-xs">Shift Scheduling</span>
+              </button>
+            </div>
+
+            <p id="sfi-module-caption" data-design-text-token="body-md" class="font-body text-body-md text-muted-accent mb-4">
+              Real-time clinical operations overview, TISS/ANS billing compliance, and immutable audit trail.
             </p>
-          </div>
-        </div>
 
-        <div class="sfi-showcase">
-          <div class="sfi-tabs" role="tablist" aria-label="SFI System Modules">
-            <button class="sfi-tab active" type="button" data-tab="dashboard" data-i18n="sfi.tabDashboard">Dashboard</button>
-            <button class="sfi-tab" type="button" data-tab="atendimento" data-i18n="sfi.tabAtend">Patient Care</button>
-            <button class="sfi-tab" type="button" data-tab="prontuario" data-i18n="sfi.tabDoc">Medical Records</button>
-            <button class="sfi-tab" type="button" data-tab="painel" data-i18n="sfi.tabPainel">Clinical Panel</button>
-            <button class="sfi-tab" type="button" data-tab="escala" data-i18n="sfi.tabEscala">Shift Scheduling</button>
-          </div>
-
-          <p id="sfi-caption" class="sfi-caption" data-i18n="sfi.descDashboard">
-            Real-time operational indicators, care queues, and key clinical metrics for management decisions.
-          </p>
-
-          <div class="browser-frame">
-            <div class="browser-bar">
-              <div class="browser-dots" aria-hidden="true">
-                <span></span><span></span><span></span>
+            <!-- Sleek dark browser mockup frame (max-height 440px) -->
+            <div class="rounded-md border border-outline bg-surface-container-high overflow-hidden flex flex-col" style="max-height: 440px;">
+              <div class="h-9 px-4 bg-surface-container border-b border-outline flex items-center justify-between shrink-0">
+                <div class="flex items-center gap-1.5" aria-hidden="true">
+                  <span class="w-2.5 h-2.5 rounded-full bg-outline"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-outline"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-outline"></span>
+                </div>
+                <span id="sfi-browser-url" class="font-mono text-mono-xs text-muted-accent">
+                  sfi.olivex.net.br/dashboard
+                </span>
+                <span class="font-mono text-mono-xs text-ice-blue">SFI v4.2</span>
               </div>
-              <div id="sfi-url" class="browser-url">fisiocentro.app / dashboard</div>
+
+              <div role="tabpanel" id="panel-dashboard" aria-labelledby="tab-dashboard" tabindex="0" class="sfi-panel overflow-hidden">
+                <img src="assets/sfi/DashboardSFI.png" alt="Fisiocentro SFI Dashboard module" class="w-full object-contain bg-[#070b16]" style="max-height: 400px;">
+              </div>
+              <div role="tabpanel" id="panel-patient" aria-labelledby="tab-patient" tabindex="0" class="sfi-panel hidden overflow-hidden">
+                <img src="assets/sfi/AtendSFI.png" alt="Fisiocentro SFI Patient Care module" class="w-full object-contain bg-[#070b16]" style="max-height: 400px;">
+              </div>
+              <div role="tabpanel" id="panel-records" aria-labelledby="tab-records" tabindex="0" class="sfi-panel hidden overflow-hidden">
+                <img src="assets/sfi/DocSFI.png" alt="Fisiocentro SFI Medical Records module" class="w-full object-contain bg-[#070b16]" style="max-height: 400px;">
+              </div>
+              <div role="tabpanel" id="panel-panel" aria-labelledby="tab-panel" tabindex="0" class="sfi-panel hidden overflow-hidden">
+                <img src="assets/sfi/PanelClinicoSFI.png" alt="Fisiocentro SFI Clinical Panel module" class="w-full object-contain bg-[#070b16]" style="max-height: 400px;">
+              </div>
+              <div role="tabpanel" id="panel-schedule" aria-labelledby="tab-schedule" tabindex="0" class="sfi-panel hidden overflow-hidden">
+                <img src="assets/sfi/GestEscalaSFI.png" alt="Fisiocentro SFI Shift Scheduling module" class="w-full object-contain bg-[#070b16]" style="max-height: 400px;">
+              </div>
             </div>
-            <div class="browser-screen">
-              <img id="sfi-image" src="assets/sfi/DashboardSFI.png" alt="SFI Dashboard" />
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 4 — TECHNICAL STACK (CLEAN SPECIFICATION TABLE) -->
+      <section id="stack" class="bg-surface-container border-t border-outline-variant py-16">
+        <div class="max-w-6xl mx-auto px-8">
+          <div class="flex items-center justify-between border-b border-outline pb-4 mb-2">
+            <h2 data-i18n="stack.heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
+              Technical Stack
+            </h2>
+            <span data-i18n="stack.sub" data-design-text-token="mono-xs" class="font-mono text-mono-xs text-muted-accent">
+              Specification Matrix
+            </span>
+          </div>
+
+          <div class="divide-y divide-outline-variant">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 py-5 items-baseline">
+              <div class="col-span-4">
+                <span data-i18n="stack.r1" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-muted-accent">Backend &amp; Messaging</span>
+              </div>
+              <div class="col-span-8">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ice-blue">
+                  Java 21, Spring Boot, Spring Cloud, Spring Data JPA, Spring Security (JWT/OAuth2), WebFlux, WebSockets/STOMP, Python, FastAPI, Node.js, NestJS, RabbitMQ, Redis
+                </p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 py-5 items-baseline">
+              <div class="col-span-4">
+                <span data-i18n="stack.r2" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-muted-accent">Frontend, Mobile &amp; Desktop</span>
+              </div>
+              <div class="col-span-8">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ice-blue">
+                  TypeScript, React, Next.js, Tailwind CSS, Electron (C/C++ FFI), React Native (Expo), Swift, SwiftUI, AppKit, UIKit
+                </p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 py-5 items-baseline">
+              <div class="col-span-4">
+                <span data-i18n="stack.r3" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-muted-accent">Cloud, DevOps &amp; Security</span>
+              </div>
+              <div class="col-span-8">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ice-blue">
+                  Linux (systemd), Docker, NGINX, Zero-Downtime Blue/Green, AWS S3, GCP, Azure, Keycloak SSO, CrowdSec IPS, CI/CD
+                </p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 py-5 items-baseline">
+              <div class="col-span-4">
+                <span data-i18n="stack.r4" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-muted-accent">Data, ETL &amp; AI Automation</span>
+              </div>
+              <div class="col-span-8">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ice-blue">
+                  PostgreSQL, MongoDB, OpenSearch, Playwright, Selenium, pdfplumber, TISS/ANS &amp; SEFAZ NF-e XML, AI Agent Orchestration
+                </p>
+              </div>
             </div>
           </div>
         </div>
+      </section>
+
+      <!-- SECTION 5 — CONTACT -->
+      <section id="contact" class="bg-surface border-t border-outline-variant py-16">
+        <div class="max-w-6xl mx-auto px-8">
+          <div class="flex flex-col gap-6">
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-muted-accent">
+                Brasília, DF, Brazil
+              </span>
+              <h2 data-i18n="contact.heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
+                Contact
+              </h2>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="mailto:joaopaulodeoliveira028@gmail.com" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-surface-container border border-outline text-ice-blue font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-secondary hover:text-on-surface">
+                <span class="material-symbols-outlined text-body-md text-muted-accent" aria-hidden="true">mail</span>
+                <span data-design-text-token="label-md">joaopaulodeoliveira028@gmail.com</span>
+              </a>
+
+              <a href="mailto:contato@olivex.net.br" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-surface-container border border-outline text-ice-blue font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-secondary hover:text-on-surface">
+                <span class="material-symbols-outlined text-body-md text-muted-accent" aria-hidden="true">business_center</span>
+                <span data-design-text-token="label-md">contato@olivex.net.br</span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/oliveira028/" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-surface-container border border-outline text-ice-blue font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-secondary hover:text-on-surface">
+                <span class="material-symbols-outlined text-body-md text-muted-accent" aria-hidden="true">person</span>
+                <span data-design-text-token="label-md">linkedin.com/in/oliveira028/</span>
+              </a>
+
+              <a href="https://github.com/OLIVEIRA028" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-surface-container border border-outline text-ice-blue font-label text-label-md transition-colors duration-state-change ease-state-change hover:border-secondary hover:text-on-surface">
+                <span class="material-symbols-outlined text-body-md text-muted-accent" aria-hidden="true">code</span>
+                <span data-design-text-token="label-md">github.com/OLIVEIRA028</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-surface border-t border-outline-variant py-6">
+      <div class="max-w-6xl mx-auto px-8 flex items-center justify-between gap-4">
+        <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-muted-accent">
+          João Paulo De Oliveira (Oliveira) • Olivex
+        </span>
+        <a href="http://lattes.cnpq.br/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-mono text-mono-xs text-ice-blue hover:text-on-surface transition-colors duration-state-change ease-state-change">
+          <span>Currículo Lattes</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+        </a>
       </div>
-    </section>
+    </footer>
 
-    <section id="stack" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <h2 data-i18n="stack.title">Technical Stack</h2>
-          <p data-i18n="stack.subtitle">Core technologies used across production systems.</p>
-        </div>
-        <div class="stack-table">
-          <div class="stack-row">
-            <span class="stack-cat">Backend &amp; Messaging</span>
-            <span class="stack-items">Java 21, Spring Boot, Spring Cloud, Spring Data JPA, Spring Security (JWT/OAuth2), WebFlux, WebSockets/STOMP, Python, FastAPI, Node.js, NestJS, RabbitMQ, Redis</span>
-          </div>
-          <div class="stack-row">
-            <span class="stack-cat">Frontend, Mobile &amp; Desktop</span>
-            <span class="stack-items">TypeScript, React, Next.js, Tailwind CSS, Electron (C/C++ FFI), React Native (Expo), Swift, SwiftUI, AppKit, UIKit</span>
-          </div>
-          <div class="stack-row">
-            <span class="stack-cat">Cloud, DevOps &amp; Security</span>
-            <span class="stack-items">Linux (systemd), Docker (multi-stage / Compose), NGINX, Zero-Downtime Blue/Green Deployments, AWS S3, GCP, Azure, Keycloak SSO, CrowdSec IPS, CI/CD</span>
-          </div>
-          <div class="stack-row">
-            <span class="stack-cat">Data, ETL &amp; AI Automation</span>
-            <span class="stack-items">PostgreSQL, MongoDB, OpenSearch, Playwright, Selenium, pdfplumber, TISS/ANS &amp; SEFAZ NF-e XML, AI Agent Orchestration</span>
-          </div>
-        </div>
-      </div>
-    </section>
+  </div>
 
-    <section id="contact" class="section">
-      <div class="container contact-wrap">
-        <div>
-          <h2 data-i18n="contact.title">Contact</h2>
-          <p data-i18n="contact.text">Brasília, DF — Brazil. Available for software engineering, architecture, and cloud projects.</p>
-        </div>
-        <div class="contact-actions">
-          <a href="mailto:joaopaulodeoliveira028@gmail.com" class="btn btn-primary">joaopaulodeoliveira028@gmail.com</a>
-          <a href="mailto:contato@olivex.net.br" class="btn btn-secondary">contato@olivex.net.br</a>
-          <a href="https://www.linkedin.com/in/oliveira028/" target="_blank" rel="noreferrer" class="btn btn-secondary">LinkedIn</a>
-          <a href="https://github.com/OLIVEIRA028" target="_blank" rel="noreferrer" class="btn btn-secondary">GitHub</a>
-        </div>
-      </div>
-    </section>
-  </main>
+  <script>
+    (function () {
+      const sfiModules = {
+        dashboard: {
+          url: 'sfi.olivex.net.br/dashboard',
+          en: 'Real-time clinical operations overview, TISS/ANS billing compliance, and immutable audit trail.',
+          pt: 'Visão geral das operações clínicas em tempo real, conformidade TISS/ANS e trilha de auditoria imutável.'
+        },
+        patient: {
+          url: 'sfi.olivex.net.br/patient-care',
+          en: 'Reception queue, insurance authorization validation (GEAP, TopSaúde, Assefaz), and session check-in.',
+          pt: 'Fila de recepção, validação de guias de convênios (GEAP, TopSaúde, Assefaz) e controle de presença.'
+        },
+        records: {
+          url: 'sfi.olivex.net.br/medical-records',
+          en: 'Electronic health records with structured clinical evolution and BouncyCastle digital signatures.',
+          pt: 'Prontuário eletrônico com evolução clínica estruturada e assinatura digital via BouncyCastle.'
+        },
+        panel: {
+          url: 'sfi.olivex.net.br/clinical-panel',
+          en: 'Low-latency waiting room display synchronized via WebSockets for patient and room calls.',
+          pt: 'Painel de chamada clínica de baixa latência sincronizado via WebSockets para salas e pacientes.'
+        },
+        schedule: {
+          url: 'sfi.olivex.net.br/shift-scheduling',
+          en: 'Clinician shift allocation grid with conflict detection and multi-unit coverage.',
+          pt: 'Escala de plantões e agenda de profissionais com detecção de conflitos e cobertura multiunidade.'
+        }
+      };
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>João Paulo De Oliveira (Oliveira) &bull; Olivex</span>
-      <a href="https://lattes.cnpq.br/7461215439014351" target="_blank" rel="noreferrer">Currículo Lattes</a>
-    </div>
-  </footer>
+      const i18n = {
+        en: {
+          'nav.systems': 'Systems',
+          'nav.olivex': 'Olivex & SFI',
+          'nav.stack': 'Stack',
+          'nav.contact': 'Contact',
+          'hero.kicker': 'Full-Stack Developer • Software Architect • Cloud Architect',
+          'hero.bio': 'Founder of Olivex and Computer Science undergraduate (UDF). I design and ship production software end-to-end — modular ERPs in Java/Spring & React/TypeScript, INPI-registered HealthTech platforms (BR512026009687-1), Python RPA pipelines, native macOS/iOS tooling, and Linux cloud infrastructure.',
+          'hero.ctaPrimary': 'View Systems',
+          'hero.ctaContact': 'Contact',
+          'systems.heading': 'Systems Built & Architecture',
+          'systems.sub': 'Production Deployments • Brasília, DF',
+          'sys1.cat': 'Retail & Distribution ERP',
+          'sys1.desc': 'Modular monolith ERP (Java 21, Spring Boot 3.3, Spring Cloud, React 19, TypeScript, Keycloak SSO, Docker Compose) separating Catalog, Receiving, Sales, Finance, and Shared Kernel, with SEFAZ NF-e XML De-Para import, Veiling integration, WebSocket/STOMP real-time updates, and Electron desktop POS with serial + native C/C++ FFI DLL integration for TEF/Pinpad (Cielo Conecta).',
+          'sys2.cat': 'HealthTech • INPI BR512026009687-1',
+          'sys2.desc': 'Clinical/hospital platform (Web & React Native/Expo), full auditability and rollback, TISS/ANS medical billing XML, BouncyCastle digital signatures, AWS S3/WebDAV, plus Python RPA bots (FastAPI, Playwright, Selenium, pdfplumber) integrated with SoulMV and GEAP/TopSaúde/WebPlan Assefaz.',
+          'sys3.cat': 'Internal Engineering Suite',
+          'sys3.desc': 'Native macOS & iOS platform (Swift, SwiftUI, AppKit, UIKit) for contracts, billing, IMAP sync, SLA Service Desk with incident telemetry, and direct SSH-tunneled observability monitoring PostgreSQL sessions, AWS S3, CrowdSec IPS, and NGINX logs.',
+          'sys4.cat': 'Open Source',
+          'sys4.desc': 'Python modular search engine (Quick Sort, Linear Search) and data structures implementations built for algorithmic clarity and predictable runtime behavior.',
+          'olivex.heading': 'Olivex & Fisiocentro SFI Platform',
+          'olivex.desc': 'Olivex is my software engineering studio focused on mission-critical enterprise and healthcare systems. SFI (INPI BR512026009687-1) is our flagship clinical management platform powering reception, electronic medical records, TISS/ANS billing, and real-time operational panels.',
+          'tab.dashboard': 'Dashboard',
+          'tab.patient': 'Patient Care',
+          'tab.records': 'Medical Records',
+          'tab.panel': 'Clinical Panel',
+          'tab.schedule': 'Shift Scheduling',
+          'stack.heading': 'Technical Stack',
+          'stack.sub': 'Specification Matrix',
+          'stack.r1': 'Backend & Messaging',
+          'stack.r2': 'Frontend, Mobile & Desktop',
+          'stack.r3': 'Cloud, DevOps & Security',
+          'stack.r4': 'Data, ETL & AI Automation',
+          'contact.heading': 'Contact'
+        },
+        pt: {
+          'nav.systems': 'Sistemas',
+          'nav.olivex': 'Olivex & SFI',
+          'nav.stack': 'Stack',
+          'nav.contact': 'Contato',
+          'hero.kicker': 'Desenvolvedor Full-Stack • Arquiteto de Software • Arquiteto Cloud',
+          'hero.bio': 'Fundador da Olivex e graduando em Ciência da Computação (UDF). Projeto e entrego software em produção de ponta a ponta — ERPs modulares em Java/Spring & React/TypeScript, plataformas HealthTech registradas no INPI (BR512026009687-1), pipelines RPA em Python, apps nativos macOS/iOS e infraestrutura Linux em nuvem.',
+          'hero.ctaPrimary': 'Ver Sistemas',
+          'hero.ctaContact': 'Contato',
+          'systems.heading': 'Sistemas & Arquitetura',
+          'systems.sub': 'Implantações em Produção • Brasília, DF',
+          'sys1.cat': 'ERP de Varejo & Distribuição',
+          'sys1.desc': 'ERP monolito modular (Java 21, Spring Boot 3.3, Spring Cloud, React 19, TypeScript, Keycloak SSO, Docker Compose) separando Catálogo, Recebimento, Vendas, Financeiro e Shared Kernel, com importação De-Para de NF-e XML SEFAZ, integração Veiling, tempo real via WebSocket/STOMP e PDV desktop Electron com serial + DLL nativa C/C++ FFI para TEF/Pinpad (Cielo Conecta).',
+          'sys2.cat': 'HealthTech • INPI BR512026009687-1',
+          'sys2.desc': 'Plataforma clínico-hospitalar (Web & React Native/Expo), auditabilidade completa e rollback, faturamento médico XML TISS/ANS, assinaturas digitais BouncyCastle, AWS S3/WebDAV e robôs RPA em Python (FastAPI, Playwright, Selenium, pdfplumber) integrados ao SoulMV e GEAP/TopSaúde/WebPlan Assefaz.',
+          'sys3.cat': 'Suíte Interna de Engenharia',
+          'sys3.desc': 'Plataforma nativa macOS & iOS (Swift, SwiftUI, AppKit, UIKit) para contratos, faturamento, sincronização IMAP, Service Desk SLA com telemetria de incidentes e observabilidade via túnel SSH monitorando sessões PostgreSQL, AWS S3, CrowdSec IPS e logs NGINX.',
+          'sys4.cat': 'Código Aberto',
+          'sys4.desc': 'Motor de busca modular em Python (Quick Sort, Busca Linear) e implementações de estruturas de dados com foco em clareza algorítmica e desempenho previsível.',
+          'olivex.heading': 'Olivex & Plataforma Fisiocentro SFI',
+          'olivex.desc': 'A Olivex é meu estúdio de engenharia de software focado em sistemas corporativos e de saúde de missão crítica. O SFI (INPI BR512026009687-1) é nossa plataforma principal de gestão clínica para recepção, prontuário eletrônico, faturamento TISS/ANS e painéis operacionais.',
+          'tab.dashboard': 'Dashboard',
+          'tab.patient': 'Atendimento',
+          'tab.records': 'Prontuário',
+          'tab.panel': 'Painel Clínico',
+          'tab.schedule': 'Escalas',
+          'stack.heading': 'Stack Técnica',
+          'stack.sub': 'Matriz de Especificações',
+          'stack.r1': 'Backend & Mensageria',
+          'stack.r2': 'Frontend, Mobile & Desktop',
+          'stack.r3': 'Cloud, DevOps & Segurança',
+          'stack.r4': 'Dados, ETL & Automação IA',
+          'contact.heading': 'Contato'
+        }
+      };
 
-  <script src="script.js"></script>
-</body>
-</html>
+      let currentLang = 'en';
+      let currentTab = 'dashboard';
+
+      const tabs = document.querySelectorAll('.sfi-tab');
+      const panels = document.querySelectorAll('.sfi-panel');
+      const captionEl = document.getElementById('sfi-module-caption');
+      const urlEl = document.getElementById('sfi-browser-url');
+
+      function activateTab(tabKey) {
+        currentTab = tabKey;
+        tabs.forEach((btn) => {
+          const isSelected = btn.getAttribute('data-sfi-tab') === tabKey;
+          btn.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+          btn.setAttribute('tabindex', isSelected ? '0' : '-1');
+          if (isSelected) {
+            btn.className = 'sfi-tab px-3 py-1.5 rounded bg-primary text-on-primary font-mono text-mono-xs transition-colors duration-tab-switch ease-tab-switch';
+          } else {
+            btn.className = 'sfi-tab px-3 py-1.5 rounded bg-surface-container border border-outline text-ice-blue font-mono text-mono-xs transition-colors duration-tab-switch ease-tab-switch hover:border-secondary hover:text-on-surface';
+          }
+        });
+
+        panels.forEach((panel) => {
+          const match = panel.id === 'panel-' + tabKey;
+          if (match) {
+            panel.classList.remove('hidden');
+          } else {
+            panel.classList.add('hidden');
+          }
+        });
+
+        const mod = sfiModules[tabKey];
+        if (mod) {
+          captionEl.textContent = mod[currentLang];
+          urlEl.textContent = mod.url;
+        }
+      }
+
+      tabs.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activateTab(btn.getAttribute('data-sfi-tab'));
+        });
+      });
+
+      const langToggle = document.getElementById('lang-toggle');
+      const langEnEl = document.getElementById('lang-en');
+      const langPtEl = document.getElementById('lang-pt');
+
+      langToggle.addEventListener('click', () => {
+        currentLang = currentLang === 'en' ? 'pt' : 'en';
+        document.documentElement.lang = currentLang === 'en' ? 'en' : 'pt-BR';
+
+        if (currentLang === 'en') {
+          langEnEl.className = 'text-on-surface font-semibold';
+          langPtEl.className = 'text-muted-accent';
+        } else {
+          langEnEl.className = 'text-muted-accent';
+          langPtEl.className = 'text-on-surface font-semibold';
+        }
+
+        const dict = i18n[currentLang];
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key]) {
+            el.textContent = dict[key];
+          }
+        });
+
+        captionEl.textContent = sfiModules[currentTab][currentLang];
+      });
+    })();
+  </script>
+
+
+</body></html>
