@@ -300,6 +300,18 @@ body {
   background: linear-gradient(160deg, rgba(65, 105, 225, 0.14), rgba(17, 25, 48, 0.85));
 }
 
+.olivex-brand {
+  margin-bottom: 14px;
+}
+
+.olivex-logo {
+  height: 36px;
+  width: auto;
+  display: block;
+  filter: url(#remove-white) invert(1) hue-rotate(180deg);
+  clip-path: inset(2px);
+}
+
 .inline-link {
   display: inline-block;
   margin-top: 16px;
