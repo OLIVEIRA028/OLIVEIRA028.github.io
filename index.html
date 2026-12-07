@@ -19,8 +19,8 @@
         <span>Oliveira</span>
       </a>
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="#olivex" data-i18n="nav.olivex">Olivex &amp; SFI</a>
         <a href="#projects" data-i18n="nav.projects">Systems</a>
+        <a href="#olivex" data-i18n="nav.olivex">Olivex &amp; SFI</a>
         <a href="#stack" data-i18n="nav.stack">Stack</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>
       </nav>
@@ -43,59 +43,16 @@
             platforms (<code>BR512026009687-1</code>), Python RPA pipelines, native macOS/iOS tooling, and Linux cloud infrastructure.
           </p>
           <div class="hero-cta">
-            <a href="#olivex" class="btn btn-primary" data-i18n="hero.ctaShowcase">Explore SFI &amp; Systems</a>
+            <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaShowcase">View Systems</a>
             <a href="https://github.com/OLIVEIRA028" target="_blank" rel="noreferrer" class="btn btn-secondary">GitHub</a>
             <a href="https://www.linkedin.com/in/oliveira028/" target="_blank" rel="noreferrer" class="btn btn-secondary">LinkedIn</a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="nav.contact">Contact</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="olivex" class="section section-alt">
-      <div class="container">
-        <div class="olivex-header">
-          <div class="olivex-brand-box">
-            <img src="assets/olivex-logo.svg" alt="Olivex" class="olivex-logo" />
-          </div>
-          <div class="olivex-intro">
-            <h2 data-i18n="olivex.title">Olivex &amp; SFI Platform</h2>
-            <p data-i18n="olivex.desc">
-              I founded <strong>Olivex</strong> to build mission-critical software for healthcare, clinics, and commercial
-              operations. Below are real screens from <strong>SFI (Sistema Fisiocentro de Informação)</strong> —
-              registered at INPI (<code>BR512026009687-1</code>) and running in production for clinical and hospital management.
-            </p>
-          </div>
-        </div>
-
-        <div class="sfi-showcase">
-          <div class="sfi-tabs" role="tablist" aria-label="SFI System Modules">
-            <button class="sfi-tab active" type="button" data-tab="dashboard" data-i18n="sfi.tabDashboard">Dashboard</button>
-            <button class="sfi-tab" type="button" data-tab="atendimento" data-i18n="sfi.tabAtend">Patient Care</button>
-            <button class="sfi-tab" type="button" data-tab="prontuario" data-i18n="sfi.tabDoc">Medical Records</button>
-            <button class="sfi-tab" type="button" data-tab="painel" data-i18n="sfi.tabPainel">Clinical Panel</button>
-            <button class="sfi-tab" type="button" data-tab="escala" data-i18n="sfi.tabEscala">Shift Scheduling</button>
-          </div>
-
-          <p id="sfi-caption" class="sfi-caption" data-i18n="sfi.descDashboard">
-            Real-time operational indicators, care queues, and key clinical metrics for management decisions.
-          </p>
-
-          <div class="browser-frame">
-            <div class="browser-bar">
-              <div class="browser-dots" aria-hidden="true">
-                <span></span><span></span><span></span>
-              </div>
-              <div id="sfi-url" class="browser-url">fisiocentro.app / dashboard</div>
-            </div>
-            <div class="browser-screen">
-              <img id="sfi-image" src="assets/sfi/DashboardSFI.png" alt="SFI Dashboard" />
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="section">
+    <section id="projects" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <h2 data-i18n="projects.title">Systems Built &amp; Architecture</h2>
@@ -179,6 +136,50 @@
               </div>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="olivex" class="section">
+      <div class="container">
+        <div class="olivex-header">
+          <div class="olivex-brand-box">
+            <img src="assets/olivex-logo.svg" alt="Olivex" class="olivex-logo" />
+          </div>
+          <div class="olivex-intro">
+            <h2 data-i18n="olivex.title">Olivex &amp; SFI Platform</h2>
+            <p data-i18n="olivex.desc">
+              I founded <strong>Olivex</strong> to build mission-critical software for healthcare, clinics, and commercial
+              operations. Below are real screens from <strong>SFI (Sistema Fisiocentro de Informação)</strong> —
+              registered at INPI (<code>BR512026009687-1</code>) and running in production for clinical and hospital management.
+            </p>
+          </div>
+        </div>
+
+        <div class="sfi-showcase">
+          <div class="sfi-tabs" role="tablist" aria-label="SFI System Modules">
+            <button class="sfi-tab active" type="button" data-tab="dashboard" data-i18n="sfi.tabDashboard">Dashboard</button>
+            <button class="sfi-tab" type="button" data-tab="atendimento" data-i18n="sfi.tabAtend">Patient Care</button>
+            <button class="sfi-tab" type="button" data-tab="prontuario" data-i18n="sfi.tabDoc">Medical Records</button>
+            <button class="sfi-tab" type="button" data-tab="painel" data-i18n="sfi.tabPainel">Clinical Panel</button>
+            <button class="sfi-tab" type="button" data-tab="escala" data-i18n="sfi.tabEscala">Shift Scheduling</button>
+          </div>
+
+          <p id="sfi-caption" class="sfi-caption" data-i18n="sfi.descDashboard">
+            Real-time operational indicators, care queues, and key clinical metrics for management decisions.
+          </p>
+
+          <div class="browser-frame">
+            <div class="browser-bar">
+              <div class="browser-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div id="sfi-url" class="browser-url">fisiocentro.app / dashboard</div>
+            </div>
+            <div class="browser-screen">
+              <img id="sfi-image" src="assets/sfi/DashboardSFI.png" alt="SFI Dashboard" />
+            </div>
+          </div>
         </div>
       </div>
     </section>
