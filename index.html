@@ -98,7 +98,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- HEADER / NAVBAR -->
     <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
-      <div class="max-w-6xl mx-auto px-8 h-16 flex items-center justify-between gap-6">
+      <div class="max-w-6xl mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-6">
         <a href="#top" class="inline-flex items-center gap-2.5 text-on-surface hover:text-secondary transition-colors duration-state-change ease-state-change">
           <span class="w-2 h-2 rounded-full bg-primary shrink-0" aria-hidden="true"></span>
           <span data-design-text-token="title-md" class="font-title text-title-md tracking-tight">Oliveira</span>
@@ -118,13 +118,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <span id="lang-pt">PT-BR</span>
         </button>
       </div>
+      <nav aria-label="Mobile navigation" class="md:hidden border-t border-outline-variant px-4 py-2 flex items-center gap-5 overflow-x-auto whitespace-nowrap">
+        <a href="#systems" data-i18n="nav.systems" class="font-mono text-mono-xs text-ice-blue hover:text-on-surface">Systems</a>
+        <a href="#olivex" data-i18n="nav.olivex" class="font-mono text-mono-xs text-ice-blue hover:text-on-surface">Olivex &amp; SFI</a>
+        <a href="#stack" data-i18n="nav.stack" class="font-mono text-mono-xs text-ice-blue hover:text-on-surface">Stack</a>
+        <a href="#certifications" data-i18n="nav.certs" class="font-mono text-mono-xs text-ice-blue hover:text-on-surface">Certifications</a>
+        <a href="#contact" data-i18n="nav.contact" class="font-mono text-mono-xs text-ice-blue hover:text-on-surface">Contact</a>
+      </nav>
     </header>
 
     <main id="top" class="flex-1">
 
       <!-- SECTION 1 — HERO (RESUME-STYLE COMPACT HEADER) -->
       <section class="bg-surface py-16">
-        <div class="max-w-6xl mx-auto px-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-8">
           <div class="flex flex-col sm:flex-row items-start gap-6 sm:gap-8">
             <img src="assets/oliveira.jpg" alt="João Paulo De Oliveira portrait" class="w-32 h-32 rounded-full object-cover border-2 border-secondary shrink-0">
             <div class="flex flex-col gap-4 max-w-3xl">
@@ -170,7 +177,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- SECTION 2 — SYSTEMS BUILT & ARCHITECTURE -->
       <section id="systems" class="bg-surface-container border-t border-outline-variant py-16">
-        <div class="max-w-6xl mx-auto px-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-8">
           <div class="flex items-center justify-between border-b border-outline pb-4 mb-2">
             <h2 data-i18n="systems.heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
               Systems Built &amp; Architecture
@@ -288,7 +295,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- SECTION 3 — OLIVEX & INTERACTIVE SFI SHOWCASE -->
       <section id="olivex" class="bg-surface border-t border-outline-variant py-16">
-        <div class="max-w-6xl mx-auto px-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-8">
 
           <!-- Header row: Olivex white badge left + description right -->
           <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-center pb-10 border-b border-outline-variant">
@@ -371,7 +378,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- SECTION 4 — TECHNICAL STACK (CLEAN SPECIFICATION TABLE) -->
       <section id="stack" class="bg-surface-container border-t border-outline-variant py-16">
-        <div class="max-w-6xl mx-auto px-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-8">
           <div class="flex items-center justify-between border-b border-outline pb-4 mb-2">
             <h2 data-i18n="stack.heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
               Technical Stack
@@ -450,7 +457,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- SECTION 4.5 — EDUCATION & CERTIFICATIONS -->
       <section id="certifications" class="bg-surface border-t border-outline-variant py-16">
-        <div class="max-w-6xl mx-auto px-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-8">
           <div class="flex items-center justify-between border-b border-outline pb-4 mb-2">
             <h2 data-i18n="certs.heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
               Education &amp; Certifications
@@ -526,7 +533,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- SECTION 5 — CONTACT -->
       <section id="contact" class="bg-surface-container border-t border-outline-variant py-16">
-        <div class="max-w-6xl mx-auto px-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-8">
           <div class="flex flex-col gap-6">
             <div class="flex flex-col gap-2">
               <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-muted-accent">
@@ -572,7 +579,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- FOOTER -->
     <footer class="bg-surface border-t border-outline-variant py-6">
-      <div class="max-w-6xl mx-auto px-8 flex items-center justify-between gap-4">
+      <div class="max-w-6xl mx-auto px-4 sm:px-8 flex items-center justify-between gap-4">
         <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-muted-accent">
           João Paulo De Oliveira (Oliveira) • Olivex
         </span>
