@@ -3,252 +3,222 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>João Paulo De Oliveira (Oliveira) — Full-Stack Developer &amp; Software/Cloud Architect</title>
-  <meta name="description" content="Portfolio of João Paulo De Oliveira (Oliveira) — Full-Stack Developer, Software Architect, Cloud Architect, and Founder of Olivex." />
+  <title>João Paulo De Oliveira (Oliveira) — Software &amp; Cloud Architect</title>
+  <meta name="description" content="João Paulo De Oliveira (Oliveira) — Full-Stack Developer, Software Architect, Cloud Architect, and Founder of Olivex." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand">
-        <span class="brand-mark">O</span>
+        <span class="brand-dot"></span>
         <span>Oliveira</span>
       </a>
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="#about" data-i18n="nav.about">About</a>
-        <a href="#projects" data-i18n="nav.projects">Projects</a>
-        <a href="#architecture" data-i18n="nav.architecture">Architecture</a>
+        <a href="#olivex" data-i18n="nav.olivex">Olivex &amp; SFI</a>
+        <a href="#projects" data-i18n="nav.projects">Systems</a>
         <a href="#stack" data-i18n="nav.stack">Stack</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>
       </nav>
-      <div class="nav-actions">
-        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language">PT-BR</button>
-      </div>
+      <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language">PT-BR</button>
     </div>
   </header>
 
   <main id="top">
     <section class="hero">
-      <div class="hero-glow" aria-hidden="true"></div>
-      <div class="container hero-content">
-        <div class="pill" data-i18n="hero.pill">Available for Architecture &amp; Engineering Consulting</div>
-        <h1>João Paulo De Oliveira <span class="accent">(Oliveira)</span></h1>
-        <p class="hero-roles" data-i18n="hero.roles">Full-Stack Developer • Software Architect • Cloud Architect</p>
-        <p class="hero-summary" data-i18n="hero.summary">
-          Founder of <strong>Olivex</strong>. I design and build mission-critical enterprise systems, modular ERPs,
-          healthcare automation platforms, and resilient cloud infrastructure.
-        </p>
-        <div class="hero-cta">
-          <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">View Case Studies</a>
-          <a href="https://github.com/OLIVEIRA028" target="_blank" rel="noreferrer" class="btn btn-secondary">GitHub Profile</a>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker" data-i18n="hero.kicker">Full-Stack Developer &bull; Software Architect &bull; Cloud Architect</p>
+          <h1>João Paulo De Oliveira <span class="accent">(Oliveira)</span></h1>
+          <p class="hero-summary" data-i18n="hero.summary">
+            Founder of <strong>Olivex</strong> and Computer Science undergraduate (UDF). I design and ship production
+            software end-to-end — modular ERPs in Java/Spring &amp; React/TypeScript, INPI-registered HealthTech
+            platforms (<code>BR512026009687-1</code>), Python RPA pipelines, native macOS/iOS tooling, and Linux cloud infrastructure.
+          </p>
+          <div class="hero-cta">
+            <a href="#olivex" class="btn btn-primary" data-i18n="hero.ctaShowcase">Explore SFI &amp; Systems</a>
+            <a href="https://github.com/OLIVEIRA028" target="_blank" rel="noreferrer" class="btn btn-secondary">GitHub</a>
+            <a href="https://www.linkedin.com/in/oliveira028/" target="_blank" rel="noreferrer" class="btn btn-secondary">LinkedIn</a>
+          </div>
         </div>
-        <div class="hero-metrics">
-          <div class="metric">
-            <span class="metric-value">Olivex</span>
-            <span class="metric-label" data-i18n="metrics.founder">Founder &amp; Lead Architect</span>
+        <div class="hero-photo-wrap">
+          <img src="assets/oliveira.jpg" alt="João Paulo De Oliveira (Oliveira)" class="hero-photo" />
+          <div class="photo-caption">Brasília, DF &bull; Olivex</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="olivex" class="section section-alt">
+      <div class="container">
+        <div class="olivex-header">
+          <div class="olivex-brand-box">
+            <img src="assets/olivex-logo.svg" alt="Olivex" class="olivex-logo" />
           </div>
-          <div class="metric">
-            <span class="metric-value">End-to-End</span>
-            <span class="metric-label" data-i18n="metrics.e2e">Web, Mobile, Desktop &amp; Cloud</span>
+          <div class="olivex-intro">
+            <h2 data-i18n="olivex.title">Olivex &amp; SFI Platform</h2>
+            <p data-i18n="olivex.desc">
+              I founded <strong>Olivex</strong> to build mission-critical software for healthcare, clinics, and commercial
+              operations. Below are real screens from <strong>SFI (Sistema Fisiocentro de Informação)</strong> —
+              registered at INPI (<code>BR512026009687-1</code>) and running in production for clinical and hospital management.
+            </p>
           </div>
-          <div class="metric">
-            <span class="metric-value">Multi-Cloud</span>
-            <span class="metric-label">AWS • GCP • Azure • Docker</span>
+        </div>
+
+        <div class="sfi-showcase">
+          <div class="sfi-tabs" role="tablist" aria-label="SFI System Modules">
+            <button class="sfi-tab active" type="button" data-tab="dashboard" data-i18n="sfi.tabDashboard">Dashboard</button>
+            <button class="sfi-tab" type="button" data-tab="atendimento" data-i18n="sfi.tabAtend">Patient Care</button>
+            <button class="sfi-tab" type="button" data-tab="prontuario" data-i18n="sfi.tabDoc">Medical Records</button>
+            <button class="sfi-tab" type="button" data-tab="painel" data-i18n="sfi.tabPainel">Clinical Panel</button>
+            <button class="sfi-tab" type="button" data-tab="escala" data-i18n="sfi.tabEscala">Shift Scheduling</button>
+          </div>
+
+          <p id="sfi-caption" class="sfi-caption" data-i18n="sfi.descDashboard">
+            Real-time operational indicators, care queues, and key clinical metrics for management decisions.
+          </p>
+
+          <div class="browser-frame">
+            <div class="browser-bar">
+              <div class="browser-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div id="sfi-url" class="browser-url">fisiocentro.app / dashboard</div>
+            </div>
+            <div class="browser-screen">
+              <img id="sfi-image" src="assets/sfi/DashboardSFI.png" alt="SFI Dashboard" />
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="about" class="section">
+    <section id="projects" class="section">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag" data-i18n="about.tag">Background</span>
-          <h2 data-i18n="about.title">Engineering &amp; Leadership</h2>
+        <div class="section-head">
+          <h2 data-i18n="projects.title">Systems Built &amp; Architecture</h2>
+          <p data-i18n="projects.subtitle">Production platforms and open-source repositories.</p>
         </div>
-        <div class="about-grid">
-          <div class="card about-card">
-            <h3 data-i18n="about.whoTitle">About Me</h3>
-            <p data-i18n="about.whoText">
-              I'm a Full-Stack Developer, Software Architect, and Cloud Architect based in Brazil. My work bridges
-              product engineering and infrastructure — taking systems from domain modeling and clean UI/UX all the way
-              to containerized deployments, observability, and automated operations.
-            </p>
-          </div>
-          <div class="card about-card highlight-card">
-            <div class="olivex-brand">
-              <img src="assets/olivex-logo.svg" alt="Olivex Logo" class="olivex-logo" />
-            </div>
-            <h3 data-i18n="about.olivexTitle">Olivex — Software Engineering</h3>
-            <p data-i18n="about.olivexText">
-              I founded <strong>Olivex</strong> to deliver high-reliability software for healthcare, clinics, and
-              commercial operations. Our ecosystem powers production environments including <strong>Fisiocentro</strong>
-              and <strong>Matsuflora</strong>, combining modern web/mobile apps, RPA bots, and real-time infrastructure telemetry.
-            </p>
-            <a href="mailto:contato@olivex.net.br" class="inline-link">contato@olivex.net.br &rarr;</a>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <section id="projects" class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag" data-i18n="projects.tag">Case Studies</span>
-          <h2 data-i18n="projects.title">Selected Products &amp; Systems</h2>
-        </div>
-        <div class="projects-grid">
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="project-type" data-i18n="projects.matsuType">Enterprise ERP &amp; POS</span>
-              <span class="project-badge">Production</span>
+        <div class="case-list">
+          <article class="case-row">
+            <div class="case-meta">
+              <span class="case-label" data-i18n="projects.matsuLabel">Retail &amp; Distribution ERP</span>
+              <h3>Matsuflora ERP &amp; POS</h3>
+              <div class="case-tags">
+                <span>Java 21</span><span>Spring Boot 3.3</span><span>Spring Cloud</span>
+                <span>React 19</span><span>TypeScript</span><span>Keycloak</span>
+                <span>Electron</span><span>Docker</span>
+              </div>
             </div>
-            <h3>Matsuflora ERP</h3>
-            <p data-i18n="projects.matsuDesc">
-              Modular monolith ERP built with domain-isolated modules (Catalog, Receiving, Sales, Shared Kernel),
-              real-time WebSocket/STOMP updates, desktop POS integration, and centralized SSO authentication.
-            </p>
-            <div class="tags">
-              <span>Java 21</span>
-              <span>Spring Boot 3.3</span>
-              <span>React 19</span>
-              <span>TypeScript</span>
-              <span>Tailwind CSS</span>
-              <span>Keycloak</span>
-              <span>Docker</span>
+            <div class="case-body">
+              <p data-i18n="projects.matsuDesc">
+                Containerized modular monolith ERP separating Catalog, Receiving, Sales, Finance, and a Shared Kernel.
+                Includes SEFAZ NF-e XML De-Para import, Veiling integration, Keycloak SSO, real-time WebSocket/STOMP
+                updates, and an Electron desktop POS communicating via serial port and native C/C++ FFI DLLs for TEF/Pinpad (Cielo Conecta).
+              </p>
             </div>
           </article>
 
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="project-type" data-i18n="projects.fisioType">Healthcare Platform &amp; RPA</span>
-              <span class="project-badge">Production</span>
+          <article class="case-row">
+            <div class="case-meta">
+              <span class="case-label" data-i18n="projects.fisioLabel">HealthTech &bull; INPI BR512026009687-1</span>
+              <h3>Fisiocentro SFI &amp; RPA Suite</h3>
+              <div class="case-tags">
+                <span>React Native</span><span>Expo</span><span>Python</span>
+                <span>FastAPI</span><span>Playwright</span><span>BouncyCastle</span>
+                <span>AWS S3</span><span>PostgreSQL</span>
+              </div>
             </div>
-            <h3>Fisiocentro Ecosystem</h3>
-            <p data-i18n="projects.fisioDesc">
-              Clinical management ecosystem featuring a cross-platform mobile app and an automated RPA suite
-              (Authorizations, Document Dispatch, Billing Discrepancies, and SFI integration) built for high availability.
-            </p>
-            <div class="tags">
-              <span>React Native</span>
-              <span>Expo</span>
-              <span>TypeScript</span>
-              <span>Python RPA</span>
-              <span>PostgreSQL</span>
-              <span>S3 Storage</span>
-            </div>
-          </article>
-
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="project-type" data-i18n="projects.olivexType">Observability &amp; Service Desk</span>
-              <span class="project-badge">Internal Suite</span>
-            </div>
-            <h3>Olivex Desk &amp; Telemetry</h3>
-            <p data-i18n="projects.olivexDesc">
-              Native macOS &amp; iOS operational command center for real-time SLA incident management, live server
-              metrics (CPU, RAM, PostgreSQL sessions, NGINX logs), and resilient SSH-tunneled observability.
-            </p>
-            <div class="tags">
-              <span>SwiftUI</span>
-              <span>AppKit</span>
-              <span>Swift Charts</span>
-              <span>Python Telemetry</span>
-              <span>PostgreSQL</span>
+            <div class="case-body">
+              <p data-i18n="projects.fisioDesc">
+                Clinical and hospital operations system with full auditability and rollback, TISS/ANS medical billing XML
+                generation, digital signatures (BouncyCastle), and selective PDF compression. Complemented by Python RPA
+                bots integrated with SoulMV and insurance portals (GEAP/TopSaúde, WebPlan Assefaz).
+              </p>
             </div>
           </article>
 
-          <article class="card project-card">
-            <div class="project-top">
-              <span class="project-type" data-i18n="projects.ossType">Open Source</span>
-              <a href="https://github.com/OLIVEIRA028/Sistema-de-Busca-para-Bibliotecas-Digitais" target="_blank" rel="noreferrer" class="project-link">Repository &rarr;</a>
+          <article class="case-row">
+            <div class="case-meta">
+              <span class="case-label" data-i18n="projects.olivexLabel">Internal Engineering Suite</span>
+              <h3>Olivex Desk &amp; Mobile</h3>
+              <div class="case-tags">
+                <span>Swift</span><span>SwiftUI</span><span>AppKit</span>
+                <span>UIKit</span><span>SSH Telemetry</span><span>NGINX</span>
+                <span>CrowdSec</span>
+              </div>
             </div>
-            <h3>Digital Library Search Engine</h3>
-            <p data-i18n="projects.ossDesc">
-              Modular Python search and catalog engine for academic repositories, implementing linear search,
-              Quick Sort ordering, and clean separation of concerns across dedicated modules.
-            </p>
-            <div class="tags">
-              <span>Python</span>
-              <span>Algorithms</span>
-              <span>Quick Sort</span>
-              <span>Modular Design</span>
+            <div class="case-body">
+              <p data-i18n="projects.olivexDesc">
+                Native macOS and iOS platform for business management, contracts, IMAP sync, and SLA Service Desk with
+                automatic incident telemetry (HTTP errors, console logs, screenshots). Features direct SSH-tunneled
+                observability monitoring PostgreSQL sessions, AWS S3, CrowdSec IPS, and NGINX error logs in real time.
+              </p>
             </div>
           </article>
-        </div>
-      </div>
-    </section>
 
-    <section id="architecture" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag" data-i18n="arch.tag">How I Design Systems</span>
-          <h2 data-i18n="arch.title">Architecture &amp; Cloud Principles</h2>
-        </div>
-        <div class="arch-grid">
-          <div class="card arch-card">
-            <h3>Modular &amp; Clean Architecture</h3>
-            <p data-i18n="arch.c1">
-              Clear domain boundaries using Modular Monoliths, DDD, Hexagonal Architecture, and Shared Kernels so
-              systems scale without coupling.
-            </p>
-          </div>
-          <div class="card arch-card">
-            <h3>Cloud, Containers &amp; IaC</h3>
-            <p data-i18n="arch.c2">
-              Production deployments across AWS, GCP, and Azure using Docker, Kubernetes, Terraform, NGINX reverse
-              proxies, and automated CI/CD pipelines.
-            </p>
-          </div>
-          <div class="card arch-card">
-            <h3>Security &amp; Observability</h3>
-            <p data-i18n="arch.c3">
-              Centralized identity with Keycloak, IPS/firewall hardening, blue-green deployment topologies, and
-              real-time database &amp; host telemetry.
-            </p>
-          </div>
+          <article class="case-row">
+            <div class="case-meta">
+              <span class="case-label" data-i18n="projects.ossLabel">Open Source</span>
+              <h3>Digital Library Search &amp; Data Structures</h3>
+              <div class="case-tags">
+                <span>Python</span><span>Quick Sort</span><span>Linear Search</span><span>Data Structures</span>
+              </div>
+            </div>
+            <div class="case-body">
+              <p data-i18n="projects.ossDesc">
+                Modular Python search engine for academic repositories and practical implementations of linked lists,
+                stacks, queues, and memory allocation.
+              </p>
+              <div class="case-links">
+                <a href="https://github.com/OLIVEIRA028/Sistema-de-Busca-para-Bibliotecas-Digitais" target="_blank" rel="noreferrer">Sistema-de-Busca-para-Bibliotecas-Digitais &rarr;</a>
+                <a href="https://github.com/OLIVEIRA028/EstruturasDeDados" target="_blank" rel="noreferrer">EstruturasDeDados &rarr;</a>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
     <section id="stack" class="section section-alt">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag" data-i18n="stack.tag">Capabilities</span>
-          <h2 data-i18n="stack.title">Tech Stack</h2>
+        <div class="section-head">
+          <h2 data-i18n="stack.title">Technical Stack</h2>
+          <p data-i18n="stack.subtitle">Core technologies used across production systems.</p>
         </div>
-        <div class="stack-grid">
-          <div class="card stack-group">
-            <h3>Languages</h3>
-            <p>TypeScript, JavaScript, Python, Java, C#, C, Swift, HTML5, CSS3</p>
+        <div class="stack-table">
+          <div class="stack-row">
+            <span class="stack-cat">Backend &amp; Messaging</span>
+            <span class="stack-items">Java 21, Spring Boot, Spring Cloud, Spring Data JPA, Spring Security (JWT/OAuth2), WebFlux, WebSockets/STOMP, Python, FastAPI, Node.js, NestJS, RabbitMQ, Redis</span>
           </div>
-          <div class="card stack-group">
-            <h3>Frontend &amp; Mobile</h3>
-            <p>React, Next.js, Tailwind CSS, React Native, Expo, Flutter, SwiftUI</p>
+          <div class="stack-row">
+            <span class="stack-cat">Frontend, Mobile &amp; Desktop</span>
+            <span class="stack-items">TypeScript, React, Next.js, Tailwind CSS, Electron (C/C++ FFI), React Native (Expo), Swift, SwiftUI, AppKit, UIKit</span>
           </div>
-          <div class="card stack-group">
-            <h3>Backend &amp; APIs</h3>
-            <p>Node.js, NestJS, Express, Spring Boot, FastAPI, Django, .NET</p>
+          <div class="stack-row">
+            <span class="stack-cat">Cloud, DevOps &amp; Security</span>
+            <span class="stack-items">Linux (systemd), Docker (multi-stage / Compose), NGINX, Zero-Downtime Blue/Green Deployments, AWS S3, GCP, Azure, Keycloak SSO, CrowdSec IPS, CI/CD</span>
           </div>
-          <div class="card stack-group">
-            <h3>Cloud, DevOps &amp; Data</h3>
-            <p>AWS, GCP, Azure, Docker, Kubernetes, Terraform, GitHub Actions, PostgreSQL, MongoDB, Redis</p>
+          <div class="stack-row">
+            <span class="stack-cat">Data, ETL &amp; AI Automation</span>
+            <span class="stack-items">PostgreSQL, MongoDB, OpenSearch, Playwright, Selenium, pdfplumber, TISS/ANS &amp; SEFAZ NF-e XML, AI Agent Orchestration</span>
           </div>
         </div>
       </div>
     </section>
 
     <section id="contact" class="section">
-      <div class="container contact-box">
-        <span class="section-tag" data-i18n="contact.tag">Get in Touch</span>
-        <h2 data-i18n="contact.title">Let's build something reliable</h2>
-        <p data-i18n="contact.text">
-          Open to software architecture consulting, full-stack product engineering, and cloud infrastructure projects.
-        </p>
-        <div class="contact-links">
-          <a href="mailto:contato@olivex.net.br" class="btn btn-primary">contato@olivex.net.br</a>
+      <div class="container contact-wrap">
+        <div>
+          <h2 data-i18n="contact.title">Contact</h2>
+          <p data-i18n="contact.text">Brasília, DF — Brazil. Available for software engineering, architecture, and cloud projects.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:joaopaulodeoliveira028@gmail.com" class="btn btn-primary">joaopaulodeoliveira028@gmail.com</a>
+          <a href="mailto:contato@olivex.net.br" class="btn btn-secondary">contato@olivex.net.br</a>
           <a href="https://www.linkedin.com/in/oliveira028/" target="_blank" rel="noreferrer" class="btn btn-secondary">LinkedIn</a>
           <a href="https://github.com/OLIVEIRA028" target="_blank" rel="noreferrer" class="btn btn-secondary">GitHub</a>
         </div>
@@ -259,7 +229,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <span>João Paulo De Oliveira (Oliveira) &bull; Olivex</span>
-      <span>github.com/OLIVEIRA028</span>
+      <a href="https://lattes.cnpq.br/7461215439014351" target="_blank" rel="noreferrer">Currículo Lattes</a>
     </div>
   </footer>
 
